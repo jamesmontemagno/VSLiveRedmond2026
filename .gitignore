@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# MAUI / mobile build artifacts
+*.apk
+*.aab
+*.ipa
+*.app
+*.msix
+*.msixsym
+*.nupkg
+
+# Local settings and secrets
+appsettings.Development.json
+secrets.json
+*.db
+*.db-shm
+*.db-wal
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
